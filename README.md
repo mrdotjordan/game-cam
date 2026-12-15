@@ -2,29 +2,29 @@
 
 **Kinect-style party games that run in a browser.** Point a webcam at the room, put the picture on your TV, and play with your whole body. Up to 5 people at once, with no controllers or accounts. The video never leaves your device.
 
-**Play it:** https://game-cam.dev-eliud-trejo.workers.dev
+**Original upstream demo (Spanish):** https://game-cam.dev-eliud-trejo.workers.dev
 
 ![Game menu](docs/screenshots/02-menu.jpg)
 
-> The UI is in Spanish (the audience this was built for). The code, docs and commit history are in English.
+> This classroom fork defaults to English. Screenshots are from the original Spanish release.
 
 ## Games
 
 | | |
 |---|---|
 | ![Keep-up](docs/screenshots/04-keep-up.jpg) | ![Bubbles](docs/screenshots/05-bubbles.jpg) |
-| **Pelota (keep-up).** Don't let the ball hit the floor. Bounce it with your head, hands, knees or feet. A fast swing hits harder, and bigger groups get more balls. | **Burbujas (bubbles).** Pop as many bubbles as you can in 60 seconds. Small bubbles are worth more and golden ones are worth 5. |
+| **Keep It Up.** Don't let the ball hit the floor. Bounce it with your head, hands, knees or feet. A fast swing hits harder, and bigger groups get more balls. | **Bubble Pop.** Pop as many bubbles as you can in 60 seconds. Small bubbles are worth more and golden ones are worth 5. |
 | ![Ninja](docs/screenshots/06-ninja.jpg) | ![Dodge](docs/screenshots/07-dodge.jpg) |
-| **Ninja.** Slice the fruit with fast hand movements and keep your hands away from the bombs. | **Esquiva (dodge).** A marker warns where each rock will fall. Nobody on the team can get hit. |
+| **Fruit Slice.** Slice the fruit with fast hand movements and keep your hands away from the bombs. | **Dodge.** A marker warns where each rock will fall. Nobody on the team can get hit. |
 | ![Workout](docs/screenshots/08-workout.jpg) | ![Results](docs/screenshots/09-results.jpg) |
-| **Estatuas (statues).** Dance while the music plays. When it stops, freeze: anyone who moves costs the team a life and gets called out in their color. | **Copia la pose (copy the pose).** A figure shows an arm pose; copy it and hold it for a second. It only uses the upper body, so it works in small rooms. |
-| **Rutina (workout).** A guided routine of squats, jumping jacks, high knees and arm raises (arm-only exercises in small rooms). Reps are counted for each person, shown above their head in their color. | **Results.** Each game keeps its own best score. Replay or go back to the menu with your hand. |
+| **Freeze Dance.** Dance while the music plays. When it stops, freeze: anyone who moves costs the team a life and gets called out in their color. | **Copy the Pose.** A figure shows an arm pose; copy it and hold it for a second. It only uses the upper body, so it works in small rooms. |
+| **Workout.** A guided routine of squats, jumping jacks, high knees and arm raises (arm-only exercises in small rooms). Reps are counted for each person, shown above their head in their color. | **Results.** Each game keeps its own best score. Replay or go back to the menu with your hand. |
 
 All games are co-op: everyone in front of the camera adds to the same score.
 
 ## Controls
 
-- **Hand hold:** hold a hand over a tile for about 1 second to pick it. To leave a game, hold the in-game *Menú* tile for 2 seconds, which avoids leaving by accident.
+- **Hand hold:** hold a hand over a tile for about 1 second to pick it. To leave a game, hold the in-game *Menu* tile for 2 seconds, which avoids leaving by accident.
 - **Touch or mouse:** tap any tile.
 - **TV remote or keyboard:** arrows and Enter to move and select, Esc or Backspace to go back to the menu, `F` for fullscreen, `M` to mute the music.
 
@@ -54,7 +54,7 @@ Every screen has background music. Three CC0 tracks from OpenGameArt play by def
 
 ## Getting started
 
-Requirements: Node 20+ and [pnpm](https://pnpm.io) 10.
+Requirements: Node 22.12+ (recommended: Node 22 LTS) and [pnpm](https://pnpm.io) 10.
 
 ```bash
 pnpm install
@@ -100,13 +100,13 @@ src/
 ├── pose/        # MoveNet wrapper, body colliders, multi-person tracker
 ├── render/      # design system (theme, icons), menu, screens, skeleton overlay
 ├── ui/          # DOM HUD, fullscreen helpers
-└── i18n/        # all user-facing text (es.json)
+└── i18n/        # all user-facing text (en.json)
 ```
 
 ### Adding a game
 
 1. Create `src/games/<id>.ts` that exports a `MiniGame<State>` (see [`src/core/types.ts`](src/core/types.ts) and [`keepUp.ts`](src/games/keepUp.ts) for a small example).
-2. Add `games.<id>.title` and `games.<id>.description` to [`src/i18n/es.json`](src/i18n/es.json).
+2. Add `games.<id>.title` and `games.<id>.description` to [`src/i18n/en.json`](src/i18n/en.json).
 3. Register it in [`src/games/registry.ts`](src/games/registry.ts) and map an icon in [`src/render/icons.ts`](src/render/icons.ts).
 
 ## Known limitations
