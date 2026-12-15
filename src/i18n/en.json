@@ -1,0 +1,117 @@
+{
+  "title": "Game Cam",
+  "hud": {
+    "score": "Score",
+    "lives": "Lives",
+    "time": "Time",
+    "best": "Best",
+    "players": "Players"
+  },
+  "actions": {
+    "enableCamera": "Enable camera",
+    "fullscreen": "Full screen",
+    "playAgain": "Play again",
+    "menu": "Menu",
+    "mute": "Mute music"
+  },
+  "menu": {
+    "pick": "Hold your hand over a game to select it",
+    "best": "Best: {score}"
+  },
+  "games": {
+    "keepUp": {
+      "title": "Keep It Up",
+      "description": "Keep the ball from touching the floor"
+    },
+    "bubbles": {
+      "title": "Bubble Pop",
+      "description": "Pop as many bubbles as you can in 60 seconds"
+    },
+    "ninja": {
+      "title": "Fruit Slice",
+      "description": "Slice fruit with your hand. Avoid the bombs!"
+    },
+    "dodge": {
+      "title": "Dodge",
+      "description": "Don't let the rocks touch you"
+    },
+    "statues": {
+      "title": "Freeze Dance",
+      "description": "Dance to the music and freeze when it stops"
+    },
+    "copyPose": {
+      "title": "Copy the Pose",
+      "description": "Copy the pose and hold it for one second"
+    },
+    "workout": {
+      "title": "Workout",
+      "description": "Follow the exercises and count your reps"
+    }
+  },
+  "workout": {
+    "rest": "Rest",
+    "next": "Next: {name}",
+    "plusOne": "+1",
+    "step": "Exercise {current} of {total}",
+    "exercises": {
+      "squats": {
+        "name": "Squats",
+        "instruction": "Bend your knees to lower yourself, then stand back up"
+      },
+      "jumpingJacks": {
+        "name": "Jumping Jacks",
+        "instruction": "Jump your feet apart and raise your arms, then return"
+      },
+      "highKnees": {
+        "name": "High Knees",
+        "instruction": "Lift your knees to hip height"
+      },
+      "armRaises": {
+        "name": "Arm Raises",
+        "instruction": "Raise both arms overhead, then lower them"
+      },
+      "sidePunches": {
+        "name": "Side Punches",
+        "instruction": "Punch to the side at shoulder height, then return"
+      },
+      "armOpeners": {
+        "name": "Arm Openers",
+        "instruction": "Bring your hands together in front, then open your arms to the sides"
+      }
+    }
+  },
+  "statues": {
+    "dance": "Dance!",
+    "freeze": "Freeze!",
+    "moved": "You moved!",
+    "safe": "Nobody moved!",
+    "caught": "Someone moved!"
+  },
+  "copyPose": {
+    "copy": "Copy the pose",
+    "nice": "Nice job!",
+    "miss": "Nobody matched the pose"
+  },
+  "messages": {
+    "installForFullscreen": "This browser does not support full screen. Tap Share, then Add to Home Screen, and open the game from that icon.",
+    "intro": "Face the camera. Stand 6–10 feet away for full-body play, or use upper-body play in a small room. Up to 5 players can join.",
+    "loading": "Loading motion tracking...",
+    "noBody": "No players detected. Face the camera with at least your upper body visible.",
+    "upperBody": "Upper-body mode detected. Games still work, and workouts will use arm exercises.",
+    "getReady": "Get ready!",
+    "gameOver": "You scored {score} points",
+    "newBest": "New high score!",
+    "cameraError": "Could not open the camera: {error}",
+    "modelError": "Could not load motion tracking: {error}"
+  },
+  "intro": {
+    "eyebrow": "Motion-controlled games"
+  },
+  "countdown": {
+    "go": "Go!"
+  },
+  "results": {
+    "score": "Score",
+    "best": "Best: {score}"
+  }
+}
