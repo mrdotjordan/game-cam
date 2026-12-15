@@ -23,8 +23,8 @@ export default defineConfig({
       manifest: {
         name: 'Game Cam',
         short_name: 'Game Cam',
-        lang: 'es',
-        description: 'Juegos de movimiento que se controlan con tu cuerpo frente a la cámara. Funciona sin conexión.',
+        lang: 'en-US',
+        description: 'Motion-controlled games using your camera. Works offline.',
         display: 'fullscreen',
         display_override: ['fullscreen', 'standalone'],
         orientation: 'any',
