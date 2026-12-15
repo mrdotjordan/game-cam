@@ -63,6 +63,17 @@ pnpm test       # unit tests (vitest)
 pnpm build      # type-check + production build in dist/
 ```
 
+### Windows setup and offline launch
+
+1. Install Node.js 22.12 or later (22 LTS recommended) from [nodejs.org](https://nodejs.org/).
+2. Keep npm and npx selected during Node.js installation. The installer uses npx to run the pinned pnpm 10.0.0 without changing your globally installed package manager.
+3. Double-click `install.bat` while connected to the internet. It downloads pnpm if needed, installs the locked dependencies, runs all automated tests, and creates the production build. Errors remain visible in the window.
+4. Double-click `launch.bat`. It opens `http://127.0.0.1:5173` and serves the built app only on this computer. Keep its window open; press Ctrl+C to stop it. Close an existing launcher before starting another.
+
+After setup, launching needs no internet: the model, fonts, and music are included locally. The production service worker also caches these files after the first successful load. Re-run `install.bat` after pulling code changes to refresh the build. A webcam is required for actual play; a computer without one shows an English camera error and cannot verify tracking or gestures. Use Chrome or Edge for classroom play.
+
+The dependency layout uses hoisted packages to avoid directory symlinks that Windows can block. Only esbuild and workerd dependency build scripts are allowed; the installer does not deploy anything.
+
 ### Playing on a TV
 
 1. Open the app on a laptop, or on a phone that has the app installed.
