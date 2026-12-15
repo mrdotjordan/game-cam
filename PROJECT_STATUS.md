@@ -4,6 +4,8 @@ Branch: english-classroom. Keep main unchanged until review.
 
 ## Baseline verification — Codex, December 14, 2026
 
+Baseline implementation and validation commit: `246e13a2596cd5045434c3ee8519e288bb40ff8b`. The following documentation commit records this delivery reference.
+
 - Pulled `origin/english-classroom` with `--ff-only`; source baseline `ab94aa73271fcbc2e6133149f013c57d8a1c1e88` was already current. Working tree was clean. Main remains at `7a4a1b542b0c5c90966408de3022d69b36422b7c`.
 - Verified the desktop installations: Node.js 26.15.0 and pnpm 10.34.10. The Codex runtime exposes separate Node 24.24.0 / pnpm 11.25.0. Also tested official portable Node 22.24.0 with the project's pinned pnpm 10.0.0, without changing global installations.
 - Installed all 429 locked dependencies. Windows sandbox restrictions rejected pnpm directory symlinks; the hoisted layout fixes dependency linking. Newer pnpm also tried a project-registration symlink. `install.bat` explicitly uses pnpm 10.0.0 through npx, avoiding that path and global package-manager changes. Approved only esbuild/workerd dependency build scripts; both rebuilt successfully.
